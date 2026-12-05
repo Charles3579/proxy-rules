@@ -46,6 +46,7 @@
 9game.cn
 9uma.cn
 a2z.org.cn
+aaplimg.com
 abetterchoice.cn
 aboutamazon.cn
 ac.cn
@@ -646,6 +647,7 @@ marscode.cn
 mashort.cn
 mcd.cn
 mcdonalds.com.cn
+me.com
 mefenglife.cn
 mefenlife.cn
 metaso.cn
@@ -686,6 +688,7 @@ myhichina.cn
 mynet.cn
 myqcloud.cn
 myqcloud.com.cn
+mzstatic.com
 nbcb.com.cn
 ncb.com.hk
 ncbchina.cn
