@@ -5,12 +5,14 @@ apple-cloudkit.com
 apple-livephotoskit.com
 apple-mapkit.com
 
+me.com
 icloud.com
 icloud-content.com
 
 axm-usercontent-apple.com
-
 networking.apple
+aaplimg.com
+mzstatic.com
 
 
 # CN
