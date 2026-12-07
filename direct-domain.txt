@@ -120,12 +120,16 @@ antbank.hk
 antgroup-inc.cn
 apple-cloudkit.com
 apple-dns.cn
+apple-dns.com
 apple-dns.com.cn
+apple-dns.net
 apple-livephotoskit.com
 apple-mapkit.com
+apple-maps.cn
 apple.cn
 apple.com
 apple.com.cn
+apple.com.edgekey.net.globalredir.akadns.net
 apptaxi.com.cn
 apzones.com
 aquaterra.cn
@@ -312,6 +316,7 @@ codehub.cn
 cofile.com.cn
 cofile.net.cn
 conac.cn
+configuration.apple.com.akadns.net
 converse.com.cn
 costco.com.cn
 coze.cn
@@ -398,6 +403,7 @@ dyinglightcommunity.cn
 eastwestbank.com
 ectencent.cn
 ectencent.com.cn
+edge-itunes-apple.com.akadns.net
 edu.cn
 eleme.cn
 eleme.com.cn
@@ -573,6 +579,7 @@ isa0.cn
 iswg.cn
 itc.cn
 itdog.cn
+itunes-apple.com.akadns.net
 jac.com.cn
 jcloudwaftest.cn
 jd-ex.cn
@@ -650,6 +657,7 @@ mcdonalds.com.cn
 me.com
 mefenglife.cn
 mefenlife.cn
+mesu-cdn.apple.com.akadns.net
 metaso.cn
 metlife.com.cn
 mgslb.cn
@@ -745,6 +753,7 @@ openrasp.org.cn
 oracle-on-qcloud.cn
 oracle-tencent.net.cn
 orangebank.com.cn
+origin-apple.com.akadns.net
 paddlepaddle.org.cn
 pagedoo.cn
 paidaojia.cn
@@ -893,6 +902,7 @@ supercellsupport.cn
 superfix.cn
 superfix.com.cn
 swd7.cn
+swdist.apple.com.akadns.net
 syurl.cn
 szyxlx.cn
 t-jh.cn
@@ -1327,6 +1337,7 @@ wbimg.cn
 wbimg.com.cn
 wcdn.cn
 we-park.cn
+weather-data.apple.com.akadns.net
 weather.com.cn
 wechatlegal.cn
 wechatpay.cn
