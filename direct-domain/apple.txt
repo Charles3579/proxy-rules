@@ -35,3 +35,4 @@ weather-data.apple.com.akadns.net
 origin-apple.com.akadns.net
 apple.com.edgekey.net.globalredir.akadns.net
 mail.me.com.akadns.net
+gc-lb.apple.com.akadns.net
