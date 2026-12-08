@@ -482,6 +482,7 @@ gaqcloud.cn
 gaqcloud.com.cn
 gaqcloudbackup.cn
 gaqcloudbackup.com.cn
+gc-lb.apple.com.akadns.net
 gitdrone.cn
 gitv.cn
 globaltenpay.cn
@@ -649,6 +650,7 @@ lululemon.cn
 m-now.cn
 mahjongai.cn
 mahjongcup.cn
+mail.me.com.akadns.net
 map-tencent.cn
 marscode.cn
 mashort.cn
