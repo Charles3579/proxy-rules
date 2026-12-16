@@ -16,6 +16,11 @@ icloud-content.com.cn
 apzones.com
 apple-maps.cn
 
+# Apple Intelligence China
+prod-yabuli.qianwen.com
+oauth2-open.qianwen.com
+yabuli-sh-prod.oss-cn-shanghai.aliyuncs.com
+
 # DNS
 apple-dns.com
 apple-dns.net
