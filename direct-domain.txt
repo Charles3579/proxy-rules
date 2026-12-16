@@ -742,6 +742,7 @@ nwcdcloud.cn
 nwcdcloud.com.cn
 nwcddns.cn
 nwcdinfosec.cn
+oauth2-open.qianwen.com
 ocbc.com
 ocbc.com.hk
 oceanengine.cn
@@ -783,6 +784,7 @@ prestodb.net.cn
 primeday.cn
 primeday.com.cn
 private-tech.cn
+prod-yabuli.qianwen.com
 projectserval.cn
 pubgno1.cn
 puma.com.cn
@@ -1404,6 +1406,7 @@ xs.cn
 xs8.cn
 xunfei.cn
 xuz0.cn
+yabuli-sh-prod.oss-cn-shanghai.aliyuncs.com
 yamaxun.cn
 yangfan.org.cn
 yangshipin.cn
